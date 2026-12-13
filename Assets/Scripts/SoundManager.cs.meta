@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 5280b98297ada4f41a575bd74e3058bf
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - bgmSource: {instanceID: 0}
+  - seSource: {instanceID: 0}
+  - titleBGM: {fileID: 8300000, guid: 69de1d2eac7cb4375a968a7287e33b66, type: 3}
+  - gameBGM: {instanceID: 0}
+  - clickSE: {fileID: 8300000, guid: 6a316b3240178402fbb8fb52101fa901, type: 3}
+  - damageSE: {instanceID: 0}
+  - highScoreSE: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
